@@ -1,15 +1,14 @@
 # skill-range
 
-**Anyone can list evaluation, RAG and agent skills on a CV, but a list does not show that the work passes a check.**
+**Try the first exercise before reading the solution.**
+
+Write a short plan for an agent that knows when to stop. The grader will tell you which sections you missed. Then move on to retrieval metrics, tool schemas and reproducible training runs.
+
+[Start K01](katas/K01-loop-contract/) · [Read the walkthrough](examples/K01_walkthrough.md) · [Browse 24 exercises](katas/)
+
+Run the grader on a deliberately incomplete answer first.
 
 [![CI](https://github.com/homayoun-safarpour/ai-eng-skill-range/actions/workflows/ci.yml/badge.svg)](https://github.com/homayoun-safarpour/ai-eng-skill-range/actions/workflows/ci.yml)
-![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12-blue)
-![License](https://img.shields.io/badge/license-MIT-green)
-![Progress](https://img.shields.io/badge/katas-24%2F24-green)
-
-AI engineering practice: 56 skills and 24 katas, each kata with a fixed grader that returns an exit code.
-
-skill-range is a set of 24 exercises (katas) in AI engineering, covering evaluation, retrieval, agent loops and reproducibility, and each kata has its own grader. We built it because a list of skills is easy to copy, and only a fixed grader shows whether a submission meets a stated rule. Given a kata and a folder of submitted files, the grader applies fixed rules, such as required headings, known metric values, file hashes or exit codes, and makes no network or model calls. It prints a PASS or FAIL line and returns exit 0 or 2, so that a reviewer or a CI job can run the same check.
 
 ```bash
 git clone https://github.com/homayoun-safarpour/ai-eng-skill-range
@@ -30,7 +29,7 @@ That command exits 2. The same kata on `katas/K01-loop-contract/fixtures/pass` e
 
 ![ai-eng-skill-range: kata submission is checked by a fixed grader per kata; the result is FAIL with exit 2](docs/readme-flow.svg)
 
-[How it works](#how-it-works) · [Results](#what-each-result-means) · [Limits](#limits) · [Interview pack](docs/INTERVIEW.md) · [Cite](#citation) · Part of [a small open stack for checking AI agents and their judges](https://homayoun-safarpour.github.io)
+[How it works](#how-it-works) · [Exit codes](#what-each-result-means) · [Limits](#limits) · [More projects](https://homayoun-safarpour.github.io/#projects)
 
 ## What each result means
 
@@ -97,7 +96,7 @@ Each kata folder holds the same files, and `tests/test_meta.py` checks that they
 | `scripts/generate_katas.py` | Writes all 24 katas with their starters, graders, fixtures and briefs |
 | `tests/test_meta.py` | Checks the 56 skill ids, the 24 katas, their files, and exit 2 on every `fixtures/fail` and `fixtures/cheat*` and exit 0 on every `fixtures/pass` |
 
-Interview pack: [docs/INTERVIEW.md](docs/INTERVIEW.md), five talking points, each backed by a command. A short walk-through of K01 is in [examples/](examples/), and the claim limits are in [docs/RELIABILITY_CARD.md](docs/RELIABILITY_CARD.md).
+[Five exercises to explain](docs/INTERVIEW.md). A short walk-through of K01 is in [examples/](examples/), and the claim limits are in [docs/RELIABILITY_CARD.md](docs/RELIABILITY_CARD.md).
 
 ## Skill map
 
